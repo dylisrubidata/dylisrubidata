@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm Rubí Loayza 👋
 
-<!--
-**dylisrubidata/dylisrubidata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm an Economist and aspiring Data Analyst currently based in Spain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+After migrating to Spain, I worked in logistics and operations while continuing to develop my skills in data analytics. My goal is to return to the data field and build a career in Business Intelligence and Data Analysis.
+
+Currently, I am:
+
+* Completing the Google Data Analytics Professional Certificate
+* Strengthening my skills in SQL, Python, Excel and Power BI
+* Improving my English towards a B2 level
+* Building real-world projects for my portfolio
+* Documenting my professional transition and learning journey
+
+## Skills
+
+### Data Analytics
+
+* SQL
+* Python
+* Pandas
+* Data Cleaning
+* Data Visualization
+* Exploratory Data Analysis (EDA)
+
+### Business Intelligence
+
+* Power BI
+* Excel
+* KPI Analysis
+* Dashboard Development
+
+### Other
+
+* Git
+* GitHub
+* Statistics
+* Economics
+* Logistics & Operations
+
+## Current Goals
+
+* Build a professional Data Analytics portfolio
+* Obtain a Data Analyst position in Spain
+* Continue learning and sharing knowledge
+* Support other professionals and migrants interested in transitioning into data careers
+
+## Projects
+
+Projects will be added here as I continue developing my portfolio.
+
+## Connect with Me
+
+* LinkedIn: linkendin.com/in/dylisrubi
+* GitHub: https://github.com/dylisrubidata
+
+Thanks for visiting my profile!
