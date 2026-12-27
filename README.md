@@ -49,11 +49,11 @@ Currently, I am:
 
 ## Projects
 
-Projects will be added here as I continue developing my portfolio.
+* [HomeStore: E-commerce Sales Analysis](https://github.com/dylisrubidata/homestore-ecommerce-analisis): sales and profitability analysis of a fictional online store with Python, SQL and Power BI.
 
 ## Connect with Me
 
-* LinkedIn: linkendin.com/in/dylisrubi
+* LinkedIn: https://www.linkedin.com/in/dylisrubi
 * GitHub: https://github.com/dylisrubidata
 
 Thanks for visiting my profile!
